@@ -3,8 +3,8 @@ module github.com/Behxrad/sample_hexagonal
 go 1.26.5
 
 require (
-	192.168.100.6/coreinno/common.git v0.0.0-20261117063954-5689a305126b
-	192.168.100.6/coreinno/proto_common.git v0.0.0-20261118062859-40cfbe6fa30d
+	192.168.100.6/coreinno/common.git v0.0.2-dev
+	192.168.100.6/coreinno/proto_common.git v0.0.2-dev
 	github.com/google/uuid v1.6.0
 	github.com/jackc/pgx/v5 v5.11.0
 	github.com/segmentio/kafka-go v0.4.51

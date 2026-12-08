@@ -2,6 +2,8 @@
 192.168.100.6/coreinno/common.git v0.0.0-20261115135028-ab1d988637c9/go.mod h1:IM6uzgmbEx8cgHW2T4Y4Job+hq3k1nM5vHVHAtl3e6A=
 192.168.100.6/coreinno/common.git v0.0.0-20261117063954-5689a305126b h1:qaZtdx9M8E/Zp7gChM3jtvB3Se6BxxZ1b0BMuVZr3YY=
 192.168.100.6/coreinno/common.git v0.0.0-20261117063954-5689a305126b/go.mod h1:ZhVSetqTeQpUOjCmsvcCPiPiQIz15GdNmxQl5D01KRI=
+192.168.100.6/coreinno/common.git v0.0.2-dev h1:fEsylnB2SShbD17kK/Tc20lMNg4BClGMf198OO0NRLo=
+192.168.100.6/coreinno/common.git v0.0.2-dev/go.mod h1:ZhVSetqTeQpUOjCmsvcCPiPiQIz15GdNmxQl5D01KRI=
 192.168.100.6/coreinno/proto_common.git v0.0.0-20261115133555-99b242514365/go.mod h1:rB+xzpLUrZRK0b2/Hy7+hd5kqfnQMT/jyf7SdnkH4ik=
 192.168.100.6/coreinno/proto_common.git v0.0.0-20261115193123-4ddac6a00f5a h1:UKgPifvT0LWPadi3HBdiu8d6vR7n/v5kRHHP+h0FcY0=
 192.168.100.6/coreinno/proto_common.git v0.0.0-20261115193123-4ddac6a00f5a/go.mod h1:rB+xzpLUrZRK0b2/Hy7+hd5kqfnQMT/jyf7SdnkH4ik=
@@ -13,6 +15,8 @@
 192.168.100.6/coreinno/proto_common.git v0.0.0-20261118054256-5b02c11bf47b/go.mod h1:rB+xzpLUrZRK0b2/Hy7+hd5kqfnQMT/jyf7SdnkH4ik=
 192.168.100.6/coreinno/proto_common.git v0.0.0-20261118062859-40cfbe6fa30d h1:DeRTRp0MOAjzdIOMDA2vmlGsfBzhQ0YSZbmssf+xn8k=
 192.168.100.6/coreinno/proto_common.git v0.0.0-20261118062859-40cfbe6fa30d/go.mod h1:rB+xzpLUrZRK0b2/Hy7+hd5kqfnQMT/jyf7SdnkH4ik=
+192.168.100.6/coreinno/proto_common.git v0.0.2-dev h1:v4af3MpwsdNJr1QnXVEWMXlDtPrxRHiVMq8crIchuSY=
+192.168.100.6/coreinno/proto_common.git v0.0.2-dev/go.mod h1:rB+xzpLUrZRK0b2/Hy7+hd5kqfnQMT/jyf7SdnkH4ik=
 github.com/davecgh/go-spew v1.1.0/go.mod h1:J7Y8YcW2NihsgmVo/mv3lAwl/skON4iLHjSsI+c5H38=
 github.com/davecgh/go-spew v1.1.1 h1:vj9j/u1bqnvCEfJOwUhtlOARqs3+rkHYY13jYWTU97c=
 github.com/davecgh/go-spew v1.1.1/go.mod h1:J7Y8YcW2NihsgmVo/mv3lAwl/skON4iLHjSsI+c5H38=

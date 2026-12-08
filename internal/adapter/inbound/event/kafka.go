@@ -229,7 +229,7 @@ func (k *KafkaAdapter) Close() error {
 }
 
 func (k *KafkaAdapter) handleProductAdd(ctx context.Context, msg kafka.Message) error {
-	var cmd inventory.CreateProductCommand
+	var cmd inventory.CreateProductRequest
 	if err := proto.Unmarshal(msg.Value, &cmd); err != nil {
 		return fmt.Errorf("unmarshal CreateProductCommand: %w", err)
 	}
@@ -253,7 +253,7 @@ func (k *KafkaAdapter) handleProductAdd(ctx context.Context, msg kafka.Message) 
 }
 
 func (k *KafkaAdapter) publishProductCreated(ctx context.Context, result api.AddProductResult) error {
-	payload, err := proto.Marshal(&inventory.CreateProductResult{
+	payload, err := proto.Marshal(&inventory.CreateProductResponse{
 		Metadata: result.MetaData.ToProto(),
 		Id:       result.ID,
 	})

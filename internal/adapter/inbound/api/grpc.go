@@ -88,7 +88,7 @@ func (s GRPCServer) Close(ctx context.Context) error {
 	return nil
 }
 
-func (s GRPCServer) CreateProduct(ctx context.Context, cmd *inventory.CreateProductCommand) (*inventory.CreateProductResult, error) {
+func (s GRPCServer) CreateProduct(ctx context.Context, cmd *inventory.CreateProductRequest) (*inventory.CreateProductResponse, error) {
 	r, err := s.ps.AddProduct(ctx, api.AddProductCommand{
 		MetaData: inbound_headers.FromProto(cmd.Metadata),
 		Product: api.Product{
@@ -99,13 +99,13 @@ func (s GRPCServer) CreateProduct(ctx context.Context, cmd *inventory.CreateProd
 	if err != nil {
 		return nil, err
 	}
-	return &inventory.CreateProductResult{
+	return &inventory.CreateProductResponse{
 		Metadata: r.MetaData.ToProto(),
 		Id:       r.ID,
 	}, nil
 }
 
-func (s GRPCServer) GetProducts(ctx context.Context, qry *inventory.GetProductsQuery) (*inventory.GetProductsResult, error) {
+func (s GRPCServer) GetProducts(ctx context.Context, qry *inventory.GetProductsRequest) (*inventory.GetProductsResponse, error) {
 	r, err := s.ps.ListProducts(ctx, api.ListProductsQuery{
 		MetaData: inbound_headers.FromProto(qry.Metadata),
 	})
@@ -113,7 +113,7 @@ func (s GRPCServer) GetProducts(ctx context.Context, qry *inventory.GetProductsQ
 		return nil, err
 	}
 
-	return &inventory.GetProductsResult{
+	return &inventory.GetProductsResponse{
 		Metadata: r.MetaData.ToProto(),
 		Products: func() []*inventory.Product {
 			products := make([]*inventory.Product, 0)
